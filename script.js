@@ -18,18 +18,11 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             }
         });
-    }, {
-        threshold: 0.2
-    });
+    }, { threshold: 0.2 });
 
     // Observe all fade-in elements and skill bars
-    fadeElements.forEach(element => {
-        observer.observe(element);
-    });
-
-    skillBars.forEach(bar => {
-        observer.observe(bar);
-    });
+    fadeElements.forEach(element => observer.observe(element));
+    skillBars.forEach(bar => observer.observe(bar));
 
     // Floating icons animation
     const floatingIcons = document.querySelectorAll('.floating-icon');
@@ -46,15 +39,15 @@ document.addEventListener('DOMContentLoaded', function () {
             const email = document.getElementById("email").value;
             const message = document.getElementById("message").value;
 
-            fetch("https://script.google.com/macros/s/AKfycbzZxeufA0mjaRx_C-oLDNK1ynyh1X6VPHboaD2zGd5FxtMJ2tx3otkDLQKQf4Ommkg0/exec", {
+            fetch("https://script.google.com/macros/s/AKfycbyjVTLZRm5rSXDnAxE_LP9Kl2-Y0KCji6WOsPLN04JKc8OJJgEHbMFZUyHgQUPx92FmCA/exec", {
                 method: "POST",
+                mode: "no-cors",  // important for bypassing CORS
                 body: JSON.stringify({ email, message }),
                 headers: {
                     "Content-Type": "application/json"
                 }
             })
-            .then(res => res.json())
-            .then(data => {
+            .then(() => {
                 alert("✅ Message sent successfully!");
                 form.reset();
             })
