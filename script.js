@@ -39,20 +39,22 @@ document.addEventListener('DOMContentLoaded', function () {
             const email = document.getElementById("email").value;
             const message = document.getElementById("message").value;
 
-            fetch("https://script.google.com/macros/s/AKfycbyjVTLZRm5rSXDnAxE_LP9Kl2-Y0KCji6WOsPLN04JKc8OJJgEHbMFZUyHgQUPx92FmCA/exec", {
+            // Build form data (URL-encoded)
+            const formData = new URLSearchParams();
+            formData.append("email", email);
+            formData.append("message", message);
+
+            fetch("https://script.google.com/macros/s/AKfycbwKG3u_03FXsIz01gzSze0zPuL3DVW5b55750ogtc_MzOSkzQUyQ9wH5_0cQsi6TwRdrw/exec", {
                 method: "POST",
-                mode: "no-cors",  // important for bypassing CORS
-                body: JSON.stringify({ email, message }),
-                headers: {
-                    "Content-Type": "application/json"
-                }
+                mode: "no-cors", // required for frontend-only submissions
+                body: formData
             })
             .then(() => {
                 alert("✅ Message sent successfully!");
                 form.reset();
             })
             .catch(err => {
-                console.error(err);
+                console.error("Error:", err);
                 alert("❌ Error sending message. Please try again.");
             });
         });
@@ -68,4 +70,3 @@ if (toggle && navLinks) {
         navLinks.classList.toggle("active");
     });
 }
-
