@@ -33,3 +33,26 @@ E-commerce prototypes with product upload & payment integration
 Community and learning platforms powered by AI-driven features
 
 I am always excited to take on new challenges, freelance opportunities, and collaborative projects where I can contribute to impactful digital solutions while continuing to learn and grow.
+
+
+# Adam Haroon Portfolio
+
+Responsive static portfolio built with HTML, CSS and vanilla JavaScript.
+
+## Files
+- `index.html` — portfolio structure and content
+- `style.css` — responsive styling and themes
+- `script.js` — navigation, theme toggle, class filters, scroll effects and email-copy action
+- `favicon.ico` — supplied favicon
+
+## Run locally
+Open `index.html` in a browser or use any static local server.
+
+## Deploy
+Upload the contents of this folder to the root of a GitHub Pages repository, or deploy this folder with Netlify/Vercel. Keep the files together.
+
+## Launch checklist
+- Confirm the text, contact details, social profiles and project URLs.
+- Check that the portrait and project-preview image URLs remain publicly accessible.
+- Contact links open email and WhatsApp; there is no backend contact form.
+
