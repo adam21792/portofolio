@@ -149,7 +149,7 @@
         }
 
         .logo span {
-            color: var(--primary);
+            color: var(--secondary);
         }
 
         .nav-links {
