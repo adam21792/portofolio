@@ -3,35 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Adam Haroon — web developer, educator and community-focused digital innovator.">
-  <title>Adam Haroon | Developer, Educator & Digital Innovator</title>
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Adam Haroon — web developer, educator and community builder. Explore projects, classes, skills and community work.">
+  <meta name="author" content="Adam Haroon">
+  <meta name="color-scheme" content="dark light">
+  <title>Adam Haroon | Developer, Educator & Community Builder</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.ico">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('ah-theme');
+        const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = saved || preferred;
+      } catch (_) {}
+    })();
+  </script>
 </head>
 <body>
-  <header class="site-header">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
     <div class="container nav-wrap">
       <a class="brand" href="#home" aria-label="Adam Haroon home">
-        <img src="https://i.postimg.cc/SxzK6jCb/LOGO.jpg" alt="Adam Haroon logo" class="brand-logo">
-        <span>ADAM<span class="accent">.</span></span>
+        <img class="brand-logo" src="https://i.postimg.cc/V6hNKmV4/favicon.png" alt="Adam Haroon logo" width="46" height="46">
+        <span>ADAM<span class="accent"></span></span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
         <a href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a>
-        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+        <a href="#classes">Classes</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
       </nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to day theme" title="Switch theme">
-        <i class="theme-icon" aria-hidden="true">☀</i><span class="theme-label">Day mode</span>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to day theme">
+        <span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Day mode</span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero section" id="home">
       <div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div>
       <div class="container hero-grid">
@@ -48,7 +63,7 @@
         <div class="hero-visual reveal">
           <div class="portrait-halo"></div>
           <div class="portrait-frame">
-            <img src="https://i.postimg.cc/5NWbC1b6/adam5-removebg-preview-1.png" alt="Portrait of Adam Haroon" onerror="this.style.display='none';document.getElementById('portrait-fallback').hidden=false">
+            <img src="https://i.postimg.cc/5NWbC1b6/adam5-removebg-preview-1.png" alt="Portrait of Adam Haroon" onerror="this.hidden=true;document.getElementById('portrait-fallback').hidden=false">
             <div class="portrait-fallback" id="portrait-fallback" hidden>AH</div>
             <div class="portrait-label"><span></span> Ideas into impact</div>
           </div>
@@ -56,7 +71,7 @@
           <div class="float-card float-learn"><b>✳</b><span><strong>Empower</strong><small>Through education</small></span></div>
         </div>
       </div>
-      <div class="container hero-foot"><span>SCROLL TO EXPLORE</span><span class="scroll-rule"></span><span>01 / 06</span></div>
+      <div class="container hero-foot"><span>SCROLL TO EXPLORE</span><span class="scroll-rule"></span><span>01 / 08</span></div>
     </section>
 
     <div class="focus-strip"><div class="container strip-inner"><span>TECHNOLOGY</span><b>✳</b><span>EDUCATION</span><b>✳</b><span>COMMUNITY</span><b>✳</b><span>INNOVATION</span></div></div>
@@ -89,9 +104,63 @@
       </div>
     </section>
 
+    <section class="section classes-section" id="classes">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div><span class="eyebrow">03 — LEARNING & CLASSES</span><h2>Learn something <span class="gradient-text">new.</span></h2></div>
+          <p>Learning areas connected to my teaching and community education work. Ask about current availability and schedules.</p>
+        </div>
+        <div class="class-toolbar reveal" role="group" aria-label="Filter classes">
+          <button class="filter-btn is-active" type="button" data-class-filter="all" aria-pressed="true">All classes</button>
+          <button class="filter-btn" type="button" data-class-filter="language" aria-pressed="false">Languages</button>
+          <button class="filter-btn" type="button" data-class-filter="digital" aria-pressed="false">Digital skills</button>
+          <button class="filter-btn" type="button" data-class-filter="creative" aria-pressed="false">Creative learning</button>
+        </div>
+        <div class="classes-grid" id="classes-grid">
+          <article class="class-card reveal" data-class-category="language">
+            <div class="class-top"><span class="class-icon">Aa</span><span class="class-tag">LANGUAGE</span></div>
+            <h3>English Language</h3><p>Build confidence in speaking, vocabulary, grammar, reading and everyday communication through guided practice.</p>
+            <ul><li>Beginner-friendly learning</li><li>Speaking and conversation practice</li><li>Vocabulary and grammar foundations</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=English%20class%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+          <article class="class-card reveal" data-class-category="language">
+            <div class="class-top"><span class="class-icon">ع</span><span class="class-tag">LANGUAGE</span></div>
+            <h3>Arabic Language</h3><p>Develop practical Arabic communication and strengthen language foundations through structured learning.</p>
+            <ul><li>Reading and writing foundations</li><li>Useful vocabulary</li><li>Everyday communication</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=Arabic%20class%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+          <article class="class-card reveal" data-class-category="digital">
+            <div class="class-top"><span class="class-icon">⌘</span><span class="class-tag">DIGITAL SKILLS</span></div>
+            <h3>Computer & Digital Skills</h3><p>Gain practical confidence using computers, essential software and the internet for study and work.</p>
+            <ul><li>Computer fundamentals</li><li>Productivity and online tools</li><li>Digital safety and confidence</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=Computer%20class%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+          <article class="class-card reveal" data-class-category="language">
+            <div class="class-top"><span class="class-icon">ف</span><span class="class-tag">CULTURE & LANGUAGE</span></div>
+            <h3>Fur Language</h3><p>Explore Fur language, vocabulary and cultural knowledge while supporting language continuity across generations.</p>
+            <ul><li>Vocabulary and expressions</li><li>Conversation practice</li><li>Cultural learning</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=Fur%20language%20class%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+          <article class="class-card reveal" data-class-category="creative">
+            <div class="class-top"><span class="class-icon">♫</span><span class="class-tag">CREATIVE LEARNING</span></div>
+            <h3>Music & Creative Skills</h3><p>Encourage creativity, expression and collaboration through introductory music and creative activities.</p>
+            <ul><li>Creative exploration</li><li>Practice and participation</li><li>Confidence through expression</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=Creative%20class%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+          <article class="class-card reveal" data-class-category="creative">
+            <div class="class-top"><span class="class-icon">✳</span><span class="class-tag">YOUTH DEVELOPMENT</span></div>
+            <h3>Youth Learning & Development</h3><p>Support young people through collaborative learning, communication, confidence and practical life skills.</p>
+            <ul><li>Teamwork and communication</li><li>Problem-solving activities</li><li>Personal development</li></ul>
+            <a class="class-link" href="mailto:adamharoon799@gmail.com?subject=Youth%20learning%20enquiry">Enquire about this class <span>↗</span></a>
+          </article>
+        </div>
+        <p class="class-note">Class availability, age groups, fees and schedules may vary. Contact me for the latest information.</p>
+      </div>
+    </section>
+
     <section class="section skills-section" id="skills">
       <div class="container">
-        <div class="section-heading-row reveal"><div><span class="eyebrow">03 — TOOLKIT</span><h2>Skills & <span class="gradient-text">capabilities.</span></h2></div><p>A practical mix of technical, instructional and community-facing skills.</p></div>
+        <div class="section-heading-row reveal"><div><span class="eyebrow">04 — TOOLKIT</span><h2>Skills & <span class="gradient-text">capabilities.</span></h2></div><p>A practical mix of technical, instructional and community-facing skills.</p></div>
         <div class="skills-grid">
           <article class="skill-panel reveal"><h3><span>⌘</span> Frontend development</h3>
             <div class="skill-row"><div><span>HTML & CSS</span><small>Web structure and styling</small></div><b>Core</b></div>
@@ -117,7 +186,7 @@
 
     <section class="section projects-section" id="projects">
       <div class="container">
-        <div class="section-heading-row reveal"><div><span class="eyebrow">04 — SELECTED WORK</span><h2>Ideas made <span class="gradient-text">real.</span></h2></div><p>A selection of websites and digital projects. Visit the live projects or explore their source code.</p></div>
+        <div class="section-heading-row reveal"><div><span class="eyebrow">05 — SELECTED WORK</span><h2>Ideas made <span class="gradient-text">real.</span></h2></div><p>A selection of websites and digital projects. Visit the live projects or explore their source code.</p></div>
         <div class="projects-grid">
           <article class="project-card project-wide reveal">
             <a class="project-image project-invoice" href="https://invoiceflow-two.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open InvoiceFlow project"><img src="https://i.postimg.cc/C1RJmVtz/in.jpg" alt="InvoiceFlow project preview" loading="lazy"><span class="image-link">↗</span></a>
@@ -146,7 +215,7 @@
 
     <section class="section journey-section" id="journey">
       <div class="container two-col">
-        <div class="section-title reveal"><span class="eyebrow">05 — EXPERIENCE & COMMUNITY</span><h2>People are at<br>the heart of <span class="gradient-text">progress.</span></h2><p class="journey-intro">My journey brings together digital creation, teaching and community participation. I value collaboration, continuous learning and practical outcomes.</p></div>
+        <div class="section-title reveal"><span class="eyebrow">06 — EXPERIENCE & COMMUNITY</span><h2>People are at<br>the heart of <span class="gradient-text">progress.</span></h2><p class="journey-intro">My journey brings together digital creation, teaching and community participation. I value collaboration, continuous learning and practical outcomes.</p></div>
         <div class="journey-list reveal">
           <article class="journey-item"><span class="timeline-dot"></span><small>COMMUNITY INITIATIVE · CAIRO</small><h3>New Discovery Center</h3><p>Contributing to a volunteer-led community initiative focused on education, capacity development and support for underserved communities.</p></article>
           <article class="journey-item"><span class="timeline-dot"></span><small>EDUCATION & TRAINING</small><h3>English teaching and digital learning</h3><p>Supporting learners through English language education, beginner technology learning and practical training activities.</p></article>
@@ -158,26 +227,26 @@
 
     <section class="contact-section section" id="contact">
       <div class="container contact-panel reveal">
-        <div class="contact-decoration"></div><span class="eyebrow">06 — GET IN TOUCH</span>
+        <div class="contact-decoration"></div><span class="eyebrow">07 — GET IN TOUCH</span>
         <h2>Have an idea?<br><span class="gradient-text">Let's build something meaningful.</span></h2>
         <p>I'm open to development projects, education initiatives, collaborations and opportunities to create positive impact.</p>
         <div class="contact-actions"><a class="button button-primary" href="mailto:adamharoon799@gmail.com">Email me <span>↗</span></a><a class="button button-outline" href="https://wa.me/201141100641?text=Hello%20Adam%2C%20I%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a></div>
-        <div class="contact-bottom"><a href="mailto:adamharoon799@gmail.com">adamharoon799@gmail.com</a><div class="social-links">
-          <a href="https://github.com/adam21792" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/adamharoon92/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn ↗</a>
-          <a href="https://x.com/AdamHaroon92" target="_blank" rel="noopener noreferrer" aria-label="X">X ↗</a>
-          <a href="https://www.facebook.com/adamharoons92" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook ↗</a>
+        <div class="contact-bottom"><a href="mailto:adamharoon799@gmail.com">adamharoon799@gmail.com</a><button class="copy-email" id="copy-email" type="button">Copy email</button><div class="social-links">
+          <a href="https://github.com/adam21792" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/adamharoon92/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://x.com/AdamHaroon92" target="_blank" rel="noopener noreferrer">X ↗</a>
+          <a href="https://www.facebook.com/adamharoons92" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
         </div></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer"><div class="container footer-inner">
-    <a class="brand" href="#home"><span class="brand-monogram">AH</span><span>ADAM<span class="accent">.</span></span></a>
-    <span>Designed with purpose. © <span id="year"></span> Adam Haroon.</span>
+  <img class="brand-logo" src="https://i.postimg.cc/V6hNKmV4/favicon.png" alt="Adam Haroon logo" width="46" height="46"><span>Designed with purpose. © <span id="year"></span> Adam Haroon.</span>
     <a href="#home" class="back-top">Back to top ↑</a>
   </div></footer>
   <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
-  <script src="script.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
 </body>
 </html>
