@@ -56,3 +56,15 @@ Upload the contents of this folder to the root of a GitHub Pages repository, or 
 - Check that the portrait and project-preview image URLs remain publicly accessible.
 - Contact links open email and WhatsApp; there is no backend contact form.
 
+
+
+## Children's English enrollment starter
+- `enroll.html` — parent/guardian inquiry page
+- `enrollment.css` — enrollment page styles (uses the existing `style.css` theme)
+- `enrollment.js` — client-side validation and email-draft handoff
+
+### Important form limitation
+This is a front-end starter only. It opens an email draft addressed to `adamharoon799@gmail.com`; it does not save inquiries to a database or provide an admin dashboard. Before collecting real student information at scale, connect a secure backend (for example Supabase) with server-side validation, access controls and a clear privacy notice. Do not collect unnecessary sensitive information about children.
+
+### Deploy with Vercel
+Commit and push the updated project files to the connected GitHub repository. Vercel should deploy the new commit automatically if the repository and production branch are correctly configured. Test `/enroll.html` after deployment.

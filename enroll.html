@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Ask about English lessons for children with Adam Haroon.">
+  <title>Children's English Enrollment | Adam Haroon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="enrollment.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('ah-theme');
+        const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = saved || preferred;
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#enrollment-main">Skip to enrollment form</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Adam Haroon home">
+        <img class="brand-logo" src="https://i.postimg.cc/V6hNKmV4/favicon.png" alt="" width="46" height="46">
+        <span>ADAM<span class="accent"></span></span>
+      </a>
+      <a class="button button-outline enroll-back" href="index.html#classes">Back to portfolio</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">
+        <span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Day mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="enrollment-main">
+    <section class="section enrollment-hero">
+      <div class="container enrollment-layout">
+        <div class="enrollment-intro">
+          <span class="eyebrow"><span class="pulse-dot"></span> ADAM HAROON ENGLISH ACADEMY</span>
+          <h1>Make English a <span class="gradient-text">confident next step.</span></h1>
+          <p class="hero-lead">Tell us a little about your child and the learning support you're looking for. A parent or guardian should complete this inquiry form.</p>
+          <div class="enrollment-points">
+            <p><strong>Age-appropriate learning</strong><br><span>Activities, vocabulary and practice designed around the learner's stage.</span></p>
+            <p><strong>Encouraging teaching</strong><br><span>English first, with Arabic explanations when helpful.</span></p>
+            <p><strong>Three lessons each week</strong><br><span>Our proposed starting schedule, with final times agreed with parents.</span></p>
+          </div>
+          <p class="enrollment-note">Submitting this form is an inquiry, not a confirmed booking. We'll contact the parent or guardian to discuss level, availability and fees.</p>
+        </div>
+
+        <form class="enrollment-form" id="enrollment-form">
+          <div class="form-heading">
+            <span class="eyebrow">PARENT / GUARDIAN INQUIRY</span>
+            <h2>Let's get started.</h2>
+            <p>Fields marked with * are required.</p>
+          </div>
+
+          <fieldset>
+            <legend>Parent or guardian</legend>
+            <label for="guardian-name">Full name *</label>
+            <input id="guardian-name" name="guardianName" autocomplete="name" required maxlength="100">
+            <label for="guardian-email">Email address *</label>
+            <input id="guardian-email" name="guardianEmail" type="email" autocomplete="email" required maxlength="160">
+            <label for="guardian-phone">WhatsApp / phone number *</label>
+            <input id="guardian-phone" name="guardianPhone" type="tel" autocomplete="tel" required maxlength="40" placeholder="Include country code">
+          </fieldset>
+
+          <fieldset>
+            <legend>Student details</legend>
+            <label for="student-name">Child's first name *</label>
+            <input id="student-name" name="studentName" required maxlength="60">
+            <label for="student-age">Child's age *</label>
+            <select id="student-age" name="studentAge" required>
+              <option value="">Choose age</option>
+              <option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option><option>11</option><option>12</option>
+              <option>13</option>
+            </select>
+            <label for="english-level">Current English level *</label>
+            <select id="english-level" name="englishLevel" required>
+              <option value="">Choose the closest option</option>
+              <option>Complete beginner</option>
+              <option>Knows some words and phrases</option>
+              <option>Can understand and use simple sentences</option>
+              <option>Not sure — please assess</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Learning preferences</legend>
+            <label for="lesson-format">Preferred lesson format *</label>
+            <select id="lesson-format" name="lessonFormat" required>
+              <option value="">Choose a format</option>
+              <option>Online</option>
+              <option>In person in Cairo</option>
+              <option>Either option</option>
+            </select>
+            <label for="schedule">Preferred days or times</label>
+            <input id="schedule" name="schedule" maxlength="120" placeholder="For example: weekday afternoons">
+            <label for="notes">Anything you'd like us to know?</label>
+            <textarea id="notes" name="notes" rows="4" maxlength="1000" placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)."></textarea>
+          </fieldset>
+
+          <label class="consent-check">
+            <input type="checkbox" id="guardian-consent" required>
+            <span>I am the parent or legal guardian, and I agree that my contact details may be used to respond to this inquiry. *</span>
+          </label>
+
+          <button class="button button-primary submit-inquiry" type="submit">Prepare enrollment inquiry <span>→</span></button>
+          <p class="form-privacy">Please do not include passwords, payment details or unnecessary sensitive information. This starter form does not store submissions online.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Adam Haroon</span>
+      <a href="index.html">Return to AdamHaroon.com</a>
+    </div>
+  </footer>
+  <script src="enrollment.js"></script>
+</body>
+</html>
