@@ -30,3 +30,18 @@
 .footer-inner a{color:var(--accent-2)}
 @media(max-width:850px){.enrollment-layout{grid-template-columns:1fr;gap:35px}.enrollment-intro{position:static}.enrollment-hero{padding-top:48px}}
 @media(max-width:520px){.enrollment-form{padding:21px}.enrollment-intro h1{font-size:2.8rem}.nav-wrap{gap:10px}.enroll-back{font-size:.75rem;padding:8px 10px}.theme-toggle{font-size:.7rem;padding:8px 10px}}
+
+/* Larger, clearer enrollment typography to match the refreshed portfolio */
+.enrollment-intro h1{font-size:clamp(3rem,5.4vw,5rem);font-weight:900}
+.enrollment-intro .hero-lead{font-size:1.2rem;line-height:1.85;font-weight:600}
+.enrollment-points strong{font-size:1.05rem;font-weight:900}
+.enrollment-points span,.enrollment-note{font-size:.96rem;line-height:1.75}
+.form-heading h2{font-size:2.25rem;font-weight:900}
+.form-heading p{font-size:1rem;line-height:1.75}
+.enrollment-form legend{font-size:1.15rem;font-weight:900}
+.enrollment-form label:not(.consent-check){font-size:.98rem;font-weight:800}
+.enrollment-form input:not([type=checkbox]),.enrollment-form select,.enrollment-form textarea{font-size:1rem;padding:15px 16px}
+.consent-check{font-size:.92rem;line-height:1.7}
+.form-privacy,.form-status{font-size:.88rem;line-height:1.7}
+.submit-inquiry{font-size:1.05rem;font-weight:900;min-height:56px}
+@media(max-width:520px){.enrollment-intro h1{font-size:2.8rem}}

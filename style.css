@@ -47,3 +47,71 @@ html[dir="rtl"] .enrollment-points p,html[dir="rtl"] .enrollment-note{text-align
 .portrait-arrow:focus-visible,.portrait-dot:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
 @media(max-width:760px){.portrait-controls{opacity:1;transform:none;bottom:57px}}
 @media(prefers-reduced-motion:reduce){.portrait-frame .portrait-slide,.portrait-controls,.portrait-dot{transition:none}}
+
+
+/* Typography and button-size accessibility upgrade */
+html{font-size:18px}
+body{font-size:1.04rem;line-height:1.75;font-weight:500}
+.nav-links a{font-size:.94rem;font-weight:700}
+.brand{font-size:1.18rem;font-weight:900}
+.language-toggle,.theme-toggle{font-size:.9rem;font-weight:800;padding:11px 16px}
+.eyebrow{font-size:.86rem;font-weight:900;letter-spacing:.11em}
+h1,h2,h3,h4{font-weight:850}
+h1{font-size:clamp(3.6rem,6.8vw,6.3rem);font-weight:900;line-height:1.08}
+.section-title h2,.section-heading-row h2{font-size:clamp(2.7rem,4.6vw,4.25rem);font-weight:900}
+.hero-lead{font-size:1.24rem;line-height:1.8;font-weight:600}
+.button{font-size:1.04rem;font-weight:850;padding:16px 25px;min-height:54px}
+.hero-facts{font-size:.96rem;font-weight:650}
+.about-copy p,.section-heading-row>p,.journey-intro{font-size:1.08rem;line-height:1.85;font-weight:500}
+.lead-copy{font-size:1.52rem;font-weight:800}
+.highlight{padding:20px}
+.highlight strong{font-size:1rem;font-weight:850}
+.highlight small{font-size:.86rem}
+.expertise-card,.class-card,.skill-panel{padding:27px}
+.expertise-card h3,.class-card h3,.skill-panel h3,.project-body h3,.journey-item h3{font-size:1.3rem;font-weight:900}
+.expertise-card p,.class-card p,.project-body p{font-size:1.02rem;line-height:1.8;font-weight:500}
+.chips span{font-size:.78rem;font-weight:750;padding:7px 11px}
+.filter-btn{font-size:.95rem;font-weight:800;padding:11px 18px;min-height:46px}
+.class-card ul{font-size:.98rem;line-height:1.8;font-weight:550}
+.class-link{font-size:1rem;font-weight:850;padding:8px 0}
+.class-tag,.project-type{font-size:.78rem;font-weight:900;letter-spacing:.09em}
+.skill-row span{font-size:1rem;font-weight:800}
+.skill-row small{font-size:.84rem}
+.skill-row>b{font-size:.78rem;font-weight:850}
+.project-body{padding:27px;gap:30px}
+.project-body h3{font-size:1.45rem}
+.project-actions{gap:10px;font-size:.98rem;white-space:normal;align-items:stretch}
+.project-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);font-size:.94rem;font-weight:850;transition:transform .2s,border-color .2s,background .2s}
+.project-actions a:hover{transform:translateY(-2px);border-color:var(--accent-2);background:var(--bg)}
+.github-row,.contact-bottom{font-size:.98rem;font-weight:650}
+.text-link{font-size:1rem;font-weight:850}
+.journey-item small{font-size:.8rem;font-weight:900}
+.journey-item h3{font-size:1.3rem}
+.journey-item p{font-size:1rem;line-height:1.8}
+.footer-inner>span,.back-top{font-size:.9rem}
+
+/* Featured sample English lesson */
+.sample-lesson{margin:34px 0 20px;padding:clamp(24px,4vw,40px);border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,var(--surface),var(--bg));box-shadow:var(--shadow)}
+.sample-lesson-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:15px}
+.lesson-kicker{font-size:.82rem;font-weight:900;letter-spacing:.1em;color:var(--accent-2)}
+.lesson-duration{padding:7px 12px;border-radius:99px;background:var(--surface-2);font-size:.8rem;font-weight:850;color:var(--muted)}
+.sample-lesson>h3{font-size:clamp(1.65rem,3vw,2.3rem);font-weight:900;margin-bottom:12px}
+.lesson-intro{max-width:850px;color:var(--muted);font-size:1.08rem;line-height:1.8}
+.lesson-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.lesson-panel{padding:23px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.lesson-panel h4{font-size:1.15rem;font-weight:900;margin-bottom:17px}
+.lesson-phrases{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.lesson-phrases li{display:grid;gap:3px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.lesson-phrases li:last-child{border-bottom:0;padding-bottom:0}
+.lesson-phrases strong{font-size:1.08rem;font-weight:900;color:var(--accent-2)}
+.lesson-phrases span,.lesson-panel p{font-size:.98rem;line-height:1.7;color:var(--muted)}
+.lesson-panel p{margin-bottom:12px}
+.lesson-panel p b{color:var(--accent-2);font-weight:900}
+.lesson-task-title{margin-top:22px}
+.lesson-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px;padding-top:19px;border-top:1px solid var(--line);font-size:.9rem;font-weight:750;color:var(--muted)}
+.lesson-enroll{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:12px;background:var(--accent);color:white;font-weight:900;font-size:.96rem}
+html[dir="rtl"] .sample-lesson,html[dir="rtl"] .lesson-panel{text-align:right}
+html[dir="rtl"] .lesson-phrases{padding-right:0}
+html[dir="rtl"] .lesson-footer{direction:rtl}
+@media(max-width:760px){html{font-size:17px}.nav-links a{font-size:1rem}.hero{padding-bottom:90px}.hero-lead{font-size:1.12rem}.button{font-size:1rem;padding:14px 20px}.project-body{padding:22px}.project-actions{align-items:stretch}.project-actions a{flex:1 1 145px}.lesson-columns{grid-template-columns:1fr}.sample-lesson{padding:22px}.lesson-panel{padding:19px}}
+@media(max-width:480px){html{font-size:16px}h1{font-size:clamp(3rem,13vw,4rem)}.section-title h2,.section-heading-row h2{font-size:2.55rem}.project-actions a{width:100%;flex-basis:100%}.lesson-footer{align-items:stretch}.lesson-enroll{justify-content:center}}
