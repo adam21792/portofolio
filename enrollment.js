@@ -19,15 +19,17 @@
       const label = themeButton.querySelector(".theme-label");
 
       if (icon) icon.textContent = dark ? "☀" : "☾";
-      if (label) label.textContent = dark ? "Day mode" : "Night mode";
+      const arabic = root.dataset.language === "ar";
+      if (label) label.textContent = arabic ? (dark ? "الوضع النهاري" : "الوضع الليلي") : (dark ? "Day mode" : "Night mode");
 
       themeButton.setAttribute(
         "aria-label",
-        dark ? "Switch to day theme" : "Switch to night theme"
+        root.dataset.language === "ar" ? (dark ? "التبديل إلى الوضع النهاري" : "التبديل إلى الوضع الليلي") : (dark ? "Switch to day theme" : "Switch to night theme")
       );
     }
   }
 
+  window.refreshThemeLabels = () => setTheme(root.dataset.theme || "dark");
   setTheme(root.dataset.theme || "dark");
 
   themeButton?.addEventListener("click", () => {
@@ -48,11 +50,11 @@
 
     if (submitButton) {
       submitButton.disabled = true;
-      submitButton.textContent = "Submitting...";
+      submitButton.textContent = root.dataset.language === "ar" ? "جارٍ الإرسال..." : "Submitting...";
     }
 
     if (status) {
-      status.textContent = "Sending your inquiry. Please wait...";
+      status.textContent = root.dataset.language === "ar" ? "جارٍ إرسال استفسارك. يرجى الانتظار..." : "Sending your inquiry. Please wait...";
     }
 
     const formData = new FormData(form);
@@ -82,24 +84,20 @@
       });
 
       if (status) {
-        status.textContent =
-          "Thank you! Your inquiry has been submitted. " +
-          "The academy will contact your parent or guardian soon. " +
-          "Please note that submission must still be verified in the academy register.";
+        status.textContent = root.dataset.language === "ar" ? "شكراً لك! تم إرسال استفسارك. ستتواصل الأكاديمية مع ولي أمرك قريباً. يرجى العلم أن الإرسال يحتاج إلى التحقق منه في سجل الأكاديمية." : "Thank you! Your inquiry has been submitted. The academy will contact your parent or guardian soon. Please note that submission must still be verified in the academy register.";
       }
 
       form.reset();
 
     } catch (error) {
       if (status) {
-        status.textContent =
-          "We couldn't submit your inquiry. Please check your connection and try again.";
+        status.textContent = root.dataset.language === "ar" ? "تعذر إرسال استفسارك. يرجى التحقق من الاتصال والمحاولة مرة أخرى." : "We couldn't submit your inquiry. Please check your connection and try again.";
       }
 
     } finally {
       if (submitButton) {
         submitButton.disabled = false;
-        submitButton.textContent = "Submit enrollment inquiry →";
+        submitButton.textContent = root.dataset.language === "ar" ? "إرسال طلب التسجيل →" : "Submit enrollment inquiry →";
       }
     }
   });

@@ -8,15 +8,19 @@
   <title>Children's English Enrollment | Adam Haroon</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="stylesheet" href="enrollment.css">
   <script>
     (() => {
       try {
         const saved = localStorage.getItem('ah-theme');
         const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        const language = localStorage.getItem('ah-language') || 'en';
         document.documentElement.dataset.theme = saved || preferred;
+        document.documentElement.dataset.language = language;
+        document.documentElement.lang = language;
+        document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
       } catch (_) {}
     })();
   </script>
@@ -30,6 +34,7 @@
         <span>ADAM<span class="accent"></span></span>
       </a>
       <a class="button button-outline enroll-back" href="index.html#classes">Back to portfolio</a>
+      <button class="language-toggle" type="button" data-language-toggle>العربية</button>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">
         <span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Day mode</span>
       </button>
@@ -99,9 +104,9 @@
               <option>Either option</option>
             </select>
             <label for="schedule">Preferred days or times</label>
-            <input id="schedule" name="schedule" maxlength="120" placeholder="For example: weekday afternoons">
+            <input id="schedule" name="schedule" maxlength="120" placeholder="For example: weekday afternoons" data-i18n-placeholder="For example: weekday afternoons">
             <label for="notes">Anything you'd like us to know?</label>
-            <textarea id="notes" name="notes" rows="4" maxlength="1000" placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)."></textarea>
+            <textarea id="notes" name="notes" rows="4" maxlength="1000" placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)." data-i18n-placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)."></textarea>
           </fieldset>
 
           <label class="consent-check">
@@ -122,6 +127,7 @@
       <a href="index.html">Return to AdamHaroon.com</a>
     </div>
   </footer>
+  <script src="language.js"></script>
   <script src="enrollment.js"></script>
 </body>
 </html>
