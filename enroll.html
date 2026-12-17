@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d1b">
-  <meta name="description" content="Ask about English lessons for children with Adam Haroon.">
-  <title>Children's English Enrollment | Adam Haroon</title>
+  <meta name="description" content="Apply to online English programs at Adam Haroon Education: Beginner English, Intermediate English and an independent Grammar course.">
+  <title>English Learning Applications | Adam Haroon Education</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
-  <link rel="stylesheet" href="enrollment.css">
+  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="enrollment.css?v=2">
   <script>
     (() => {
       try {
@@ -26,14 +26,14 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#enrollment-main">Skip to enrollment form</a>
+  <a class="skip-link" href="#enrollment-main">Skip to application form</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="Adam Haroon home">
         <img class="brand-logo" src="https://i.postimg.cc/V6hNKmV4/favicon.png" alt="" width="46" height="46">
         <span>ADAM<span class="accent"></span></span>
       </a>
-      <a class="button button-outline enroll-back" href="index.html#classes">Back to portfolio</a>
+      <a class="button button-outline enroll-back" href="index.html#classes">Back to website</a>
       <button class="language-toggle" type="button" data-language-toggle>العربية</button>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">
         <span class="theme-icon" aria-hidden="true">☀</span><span class="theme-label">Day mode</span>
@@ -45,77 +45,120 @@
     <section class="section enrollment-hero">
       <div class="container enrollment-layout">
         <div class="enrollment-intro">
-          <span class="eyebrow"><span class="pulse-dot"></span> ADAM HAROON ENGLISH ACADEMY</span>
-          <h1>Make English a <span class="gradient-text">confident next step.</span></h1>
-          <p class="hero-lead">Tell us a little about your child and the learning support you're looking for. A parent or guardian should complete this inquiry form.</p>
+          <span class="eyebrow"><span class="pulse-dot"></span> ADAM HAROON EDUCATION</span>
+          <h1>Learn English with <span class="gradient-text">confidence.</span></h1>
+          <p class="hero-lead">Apply to an online English program designed around your learning goals, current level and age group.</p>
           <div class="enrollment-points">
-            <p><strong>Age-appropriate learning</strong><br><span>Activities, vocabulary and practice designed around the learner's stage.</span></p>
-            <p><strong>Encouraging teaching</strong><br><span>English first, with Arabic explanations when helpful.</span></p>
-            <p><strong>Three lessons each week</strong><br><span>Our proposed starting schedule, with final times agreed with parents.</span></p>
+            <p><strong>Three independent programs</strong><br><span>Beginner English, Intermediate English and a standalone Grammar course.</span></p>
+            <p><strong>Learning for all age groups</strong><br><span>Children, teenagers and adults are reviewed for age-appropriate classes.</span></p>
+            <p><strong>British English foundation</strong><br><span>Beginner and Intermediate pathways use Oxford Headway where suitable, with UK pronunciation practice. Grammar is a separate course.</span></p>
+            <p><strong>Online teaching</strong><br><span>All classes are delivered online. Session times are confirmed after review.</span></p>
           </div>
-          <p class="enrollment-note">Submitting this form is an inquiry, not a confirmed booking. We'll contact the parent or guardian to discuss level, availability and fees.</p>
+          <p class="enrollment-note">Submitting an application does not confirm admission or reserve a place. The team will review the learner's level, age suitability and session availability.</p>
         </div>
 
-        <form class="enrollment-form" id="enrollment-form">
+        <form class="enrollment-form" id="enrollment-form" method="post" target="ahe-response-frame" accept-charset="UTF-8">
           <div class="form-heading">
-            <span class="eyebrow">PARENT / GUARDIAN INQUIRY</span>
-            <h2>Let's get started.</h2>
+            <span class="eyebrow">ONLINE PROGRAM APPLICATION</span>
+            <h2>Start your application.</h2>
             <p>Fields marked with * are required.</p>
           </div>
 
           <fieldset>
-            <legend>Parent or guardian</legend>
-            <label for="guardian-name">Full name *</label>
-            <input id="guardian-name" name="guardianName" autocomplete="name" required maxlength="100">
-            <label for="guardian-email">Email address *</label>
-            <input id="guardian-email" name="guardianEmail" type="email" autocomplete="email" required maxlength="160">
-            <label for="guardian-phone">WhatsApp / phone number *</label>
-            <input id="guardian-phone" name="guardianPhone" type="tel" autocomplete="tel" required maxlength="40" placeholder="Include country code">
+            <legend>Learner information</legend>
+            <label for="learner-first-name">First name *</label>
+            <input id="learner-first-name" name="learnerFirstName" autocomplete="given-name" required maxlength="80">
+            <label for="learner-last-name">Last name</label>
+            <input id="learner-last-name" name="learnerLastName" autocomplete="family-name" maxlength="80">
+            <label for="learner-age">Age in years *</label>
+            <input id="learner-age" name="learnerAge" type="number" inputmode="numeric" min="1" max="120" step="1" required>
+            <p class="field-help">Applicants under 18 must provide a parent or legal guardian and documented consent.</p>
+            <label for="learner-country">Country of residence</label>
+            <input id="learner-country" name="learnerCountry" autocomplete="country-name" maxlength="80">
           </fieldset>
 
           <fieldset>
-            <legend>Student details</legend>
-            <label for="student-name">Child's first name *</label>
-            <input id="student-name" name="studentName" required maxlength="60">
-            <label for="student-age">Child's age *</label>
-            <select id="student-age" name="studentAge" required>
-              <option value="">Choose age</option>
-              <option>6</option><option>7</option><option>8</option>
-              <option>9</option><option>10</option><option>11</option><option>12</option>
-              <option>13</option>
+            <legend>Choose a program</legend>
+            <label for="program-id">English program *</label>
+            <select id="program-id" name="programId" required>
+              <option value="">Choose a program</option>
+              <option value="AHE-ENG-BEG">English for Beginners</option>
+              <option value="AHE-ENG-INT">Intermediate English</option>
+              <option value="AHE-ENG-GRAM">Independent English Grammar</option>
             </select>
             <label for="english-level">Current English level *</label>
             <select id="english-level" name="englishLevel" required>
-              <option value="">Choose the closest option</option>
+              <option value="">Choose the closest description</option>
               <option>Complete beginner</option>
               <option>Knows some words and phrases</option>
               <option>Can understand and use simple sentences</option>
+              <option>Can communicate in everyday situations</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
               <option>Not sure — please assess</option>
             </select>
+            <label for="learning-goals">What would you like to achieve?</label>
+            <textarea id="learning-goals" name="learningGoals" rows="3" maxlength="800" placeholder="For example: improve speaking, grammar or academic English." data-i18n-placeholder="For example: improve speaking, grammar or academic English."></textarea>
+          </fieldset>
+
+          <fieldset id="guardian-fields" hidden>
+            <legend>Parent or legal guardian — required for learners under 18</legend>
+            <label for="guardian-name">Parent / legal guardian full name *</label>
+            <input id="guardian-name" name="guardianName" autocomplete="name" maxlength="120">
+            <label for="guardian-email">Parent / legal guardian email *</label>
+            <input id="guardian-email" name="guardianEmail" type="email" autocomplete="email" maxlength="160">
+            <label for="guardian-phone">Parent / legal guardian phone or WhatsApp *</label>
+            <input id="guardian-phone" name="guardianPhone" type="tel" autocomplete="tel" maxlength="40" placeholder="Include country code" data-i18n-placeholder="Include country code">
+            <label for="guardian-relationship">Relationship to learner *</label>
+            <select id="guardian-relationship" name="guardianRelationship">
+              <option value="">Choose relationship</option>
+              <option value="Parent">Parent</option>
+              <option value="Legal guardian">Legal guardian</option>
+            </select>
+            <label class="consent-check consent-block">
+              <input type="checkbox" id="guardian-consent" name="guardianConsent" value="yes">
+              <span>I confirm that I am the learner's parent or legal guardian and authorize this application. I agree that Adam Haroon Education may contact me about this application. *</span>
+            </label>
+          </fieldset>
+
+          <fieldset id="adult-contact-fields" hidden>
+            <legend>Adult applicant contact details</legend>
+            <label for="learner-email">Email address *</label>
+            <input id="learner-email" name="learnerEmail" type="email" autocomplete="email" maxlength="160">
+            <label for="learner-phone">Phone or WhatsApp number</label>
+            <input id="learner-phone" name="learnerPhone" type="tel" autocomplete="tel" maxlength="40" placeholder="Include country code" data-i18n-placeholder="Include country code">
           </fieldset>
 
           <fieldset>
-            <legend>Learning preferences</legend>
-            <label for="lesson-format">Preferred lesson format *</label>
-            <select id="lesson-format" name="lessonFormat" required>
-              <option value="">Choose a format</option>
-              <option>Online</option>
-              <option>In person in Cairo</option>
-              <option>Either option</option>
+            <legend>Online learning preferences</legend>
+            <input type="hidden" name="deliveryMode" value="Online">
+            <label for="preferred-language">Preferred communication language</label>
+            <select id="preferred-language" name="preferredLanguage">
+              <option value="English">English</option>
+              <option value="Arabic">Arabic</option>
+              <option value="Other">Other</option>
             </select>
-            <label for="schedule">Preferred days or times</label>
-            <input id="schedule" name="schedule" maxlength="120" placeholder="For example: weekday afternoons" data-i18n-placeholder="For example: weekday afternoons">
-            <label for="notes">Anything you'd like us to know?</label>
-            <textarea id="notes" name="notes" rows="4" maxlength="1000" placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)." data-i18n-placeholder="Learning goals, questions or support needs (please avoid sharing sensitive medical details)."></textarea>
+            <label for="time-zone">Your time zone</label>
+            <input id="time-zone" name="timeZone" maxlength="80" placeholder="For example: Africa/Cairo" data-i18n-placeholder="For example: Africa/Cairo">
+            <label for="preferred-schedule">Preferred days or times</label>
+            <input id="preferred-schedule" name="preferredSchedule" maxlength="160" placeholder="For example: weekday evenings" data-i18n-placeholder="For example: weekday evenings">
+            <label for="application-notes">Additional information (optional)</label>
+            <textarea id="application-notes" name="notes" rows="3" maxlength="1000" placeholder="Questions or learning context. Please do not include sensitive medical or financial details." data-i18n-placeholder="Questions or learning context. Please do not include sensitive medical or financial details."></textarea>
           </fieldset>
 
-          <label class="consent-check">
-            <input type="checkbox" id="guardian-consent" required>
-            <span>I am the parent or legal guardian, and I agree that my contact details may be used to respond to this inquiry. *</span>
+          <label class="consent-check consent-block">
+            <input type="checkbox" id="privacy-acknowledged" name="privacyAcknowledged" value="yes" required>
+            <span>I have read the <a href="privacy.html" target="_blank" rel="noopener">Privacy Notice</a> and understand how the information in this application will be used. *</span>
           </label>
 
-          <button class="button button-primary submit-inquiry" type="submit">Prepare enrollment inquiry <span>→</span></button>
-          <p class="form-privacy">Please do not include passwords, payment details or unnecessary sensitive information. This starter form does not store submissions online.</p>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website-field">Leave this field empty</label>
+            <input id="website-field" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="clientRequestId" id="client-request-id" value="">
+
+          <p class="form-privacy">Applications are reviewed by the education team. Admission is confirmed only after the team contacts you. Guardian consent is required for every learner under 18.</p>
+          <button class="button button-primary submit-inquiry" type="submit" id="submit-application">Submit application <span>→</span></button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -123,11 +166,12 @@
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© <span id="year"></span> Adam Haroon</span>
+      <span>© <span id="year"></span> Adam Haroon Education</span>
       <a href="index.html">Return to AdamHaroon.com</a>
     </div>
   </footer>
+  <iframe id="ahe-response-frame" name="ahe-response-frame" title="Application submission response" class="submission-frame" aria-hidden="true"></iframe>
   <script src="language.js"></script>
-  <script src="enrollment.js"></script>
+  <script src="enrollment.js?v=2"></script>
 </body>
 </html>

@@ -58,13 +58,12 @@ Upload the contents of this folder to the root of a GitHub Pages repository, or 
 
 
 
-## Children's English enrollment starter
-- `enroll.html` — parent/guardian inquiry page
-- `enrollment.css` — enrollment page styles (uses the existing `style.css` theme)
-- `enrollment.js` — client-side validation and email-draft handoff
+## Adam Haroon Education — Admissions V2 (staging)
+- `enroll.html` — multi-program application for children, teenagers and adults.
+- `enrollment.js` — conditional guardian/adult fields and verified Apps Script response messaging.
+- `privacy.html` — draft privacy notice; legal review required before public launch.
+- `apps-script/Code.gs` — Apps Script V2 backend source for the existing Google Sheets workbook.
+- `SETUP-APPS-SCRIPT.md` — deployment and test checklist.
+- `CHANGELOG-ADMISSIONS-V2.md` — implementation scope and remaining work.
 
-### Important form limitation
-This is a front-end starter only. It opens an email draft addressed to `adamharoon799@gmail.com`; it does not save inquiries to a database or provide an admin dashboard. Before collecting real student information at scale, connect a secure backend (for example Supabase) with server-side validation, access controls and a clear privacy notice. Do not collect unnecessary sensitive information about children.
-
-### Deploy with Vercel
-Commit and push the updated project files to the connected GitHub repository. Vercel should deploy the new commit automatically if the repository and production branch are correctly configured. Test `/enroll.html` after deployment.
+**Do not publish the new form until the Apps Script V2 code is deployed to the selected endpoint and adult/minor test applications have passed.**
