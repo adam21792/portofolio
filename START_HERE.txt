@@ -1,0 +1,31 @@
+NDC v0.6.0 — Financial and administrative management
+For your EXISTING WORKING v0.5.0 Python 3.14 / Django 5.2.20 project.
+Do not create a new project, delete the database, or copy .venv.
+1. Stop the running Django server with Ctrl+C.
+2. Extract the complete ZIP to Downloads. Do not run the script inside the ZIP.
+3. Double-click apply_finance.bat and confirm the correct existing project path.
+   OR run these commands individually from your existing project PowerShell:
+   Test-Path .\manage.py
+   $update = Get-ChildItem "$env:USERPROFILE\Downloads" -Recurse -Filter "apply_finance.py" -File | Select-Object -First 1
+   .\.venv\Scripts\python.exe $update.FullName --project (Get-Location).Path
+4. Wait for SUCCESS: NDC v0.6.0. Protect the pre-upgrade backup folder.
+   If an error occurs, do not delete files or restart; send the displayed output.
+5. Start the original project:
+   .\start_windows.bat
+6. Inspect these staff pages using your existing administration account:
+   http://127.0.0.1:8000/staff/ndc/finance/
+   http://127.0.0.1:8000/staff/ndc/finance/records/charges/
+   http://127.0.0.1:8000/staff/ndc/finance/records/payments/
+   http://127.0.0.1:8000/staff/ndc/finance/reports/
+   http://127.0.0.1:8000/staff/ndc/administration/
+   http://127.0.0.1:8000/staff/ndc/finance/records/assets/
+   http://127.0.0.1:8000/staff/ndc/readiness/
+   http://127.0.0.1:8000/staff/ndc/academics/
+   http://127.0.0.1:8000/healthz/
+7. Optional explicitly synthetic test learner:
+   .\.venv\Scripts\python.exe manage.py seed_finance_preview --confirm-synthetic
+   Creates a private unpublished course and one demo adult learner with a 500 EGP
+   sample fee, not a charge, actual payment or approved financial record.
+   Use separate synthetic staff accounts with authorized groups for submission and review.
+No real data, public payments/donations, payroll or statutory accounting.
+See installed docs/NDC_22_APPROVAL.md for workflow details and limitations.

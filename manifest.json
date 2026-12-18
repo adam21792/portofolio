@@ -1,0 +1,182 @@
+{
+  "administration/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "administration/migrations/0001_initial.py": {
+    "before": null,
+    "after": "7d10151071f9db08bf950913575363f6d90f569f04da45ec5cc2df227ae2200e"
+  },
+  "administration/migrations/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "administration/models.py": {
+    "before": null,
+    "after": "24fb95d1a47cac432cabb7f53bcffb1edafb1926dbb7ef7f0c7eb55fe71107de"
+  },
+  "assets/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "assets/migrations/0001_initial.py": {
+    "before": null,
+    "after": "2912a14f43108ca06df4e548274c0d3c03dddbb8811f9b22ec54eebd149e26ab"
+  },
+  "assets/migrations/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "assets/models.py": {
+    "before": null,
+    "after": "098c0add28c9c391a5dfa2ed1efb435d9d55e258b665bd5e9afe266774295f1d"
+  },
+  "billing/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "billing/migrations/0001_initial.py": {
+    "before": null,
+    "after": "ac27fdf9f4f088e486a18b5083f4dddaf215f8c82a8a7ce1dd61076e90ce9c70"
+  },
+  "billing/migrations/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "billing/models.py": {
+    "before": null,
+    "after": "0db818f57dc6db7018854d692ee597cdcce5560bf14f9d3c8a3d6578c900982e"
+  },
+  "config/settings.py": {
+    "before": "e1d150079eebcdab4bc5b119897b4319949cae0e824597df16b4f87906928b5b",
+    "after": "ec93b4a09140d5d8abcdf3f00d8d8871b41bb2c85db3b2c64fe61c9030a0a13d"
+  },
+  "config/urls.py": {
+    "before": "c3add30815953247627a2d0b1c1e2af8dc3cbe186e168f03697e400305bac487",
+    "after": "a4c2514f600583ece4773286742959bfe81022a7e6d45c00601cdf99f8123766"
+  },
+  "core/roles.py": {
+    "before": "ec90e74f4de07fee85ac89d7082bb5ea20ee47fa4e9395a96cdba6280fb41595",
+    "after": "e0412ca63fabaae68c5afe590cd79af29dcd81ba35b60afd412bda1db3d26eb9"
+  },
+  "core/test_organization.py": {
+    "before": "7e75c1cecfdf8f1c7410f087d28300d3e08f90a9416bcc6f25cfdc86fb048fb1",
+    "after": "c9f50d9d0b1d027dab05ecf6255cc25ec4982b421cb86e4810bb35a04ecf3426"
+  },
+  "docs/NDC_22_APPROVAL.md": {
+    "before": null,
+    "after": "6d9ca2388a3e40f3d4b9a89752ab7b7fe505460ab3fc336862b450ff07fd2184"
+  },
+  "finance/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "finance/common.py": {
+    "before": null,
+    "after": "48b8e0cc42e9ebde8411b8d44a18f809672f45121dbfa0669a867ab2bc3f5fb3"
+  },
+  "finance/forms.py": {
+    "before": null,
+    "after": "c74fa8cb2581f0c6e949134d3c5809965229e33e22c1abb4ca6c942b0c67309f"
+  },
+  "finance/management/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "finance/management/commands/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "finance/management/commands/ndc22_status.py": {
+    "before": null,
+    "after": "24b235e702bbdaeaaaec30690d3dec763787e20ed6961aa57124db54b2eb4097"
+  },
+  "finance/management/commands/seed_finance_preview.py": {
+    "before": null,
+    "after": "1bc262ae25f82f1e83d004ea78964e37536110a7c487ced121831514f596c478"
+  },
+  "finance/migrations/0001_initial.py": {
+    "before": null,
+    "after": "3737e7a30295ad1e78b1f2edd4d8413dc5e52b9bbac56d80ef7464fbd1cd920f"
+  },
+  "finance/migrations/0002_preview_lock.py": {
+    "before": null,
+    "after": "114ea6156f91695eb057619d3509cb0edc76d195427927e5c56a1a31fe3b6a52"
+  },
+  "finance/migrations/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "finance/models.py": {
+    "before": null,
+    "after": "0ee567eee2bc5c6902fe7104d486a2e758583d5506b363819a542143dcd15d68"
+  },
+  "finance/services.py": {
+    "before": null,
+    "after": "ea5a1167feae0075a1d7e79459648edb679b10ce1c1fa63ff7ea99a4f0091784"
+  },
+  "finance/tests.py": {
+    "before": null,
+    "after": "f269987e2a19b90d00becc79081c827345508c23d9bd1b1f864feabdcee206b1"
+  },
+  "finance/urls.py": {
+    "before": null,
+    "after": "0e3bcc94c8ef649936d5ebdb2018f4054487509c1c5f5bad974072bd3cb5faeb"
+  },
+  "finance/views.py": {
+    "before": null,
+    "after": "f248c3da3d5ff742a2701e0a73afda3e6ae8bbdccfb55f65f10553afa091eb17"
+  },
+  "funding/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "funding/migrations/0001_initial.py": {
+    "before": null,
+    "after": "e4e4fa3e1c63b964d57479563e4ae0c658eb274f0d217ba8926237269b99cd2a"
+  },
+  "funding/migrations/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "funding/models.py": {
+    "before": null,
+    "after": "01278873671d2bae37490161c768160d73523b1dab9d740e9d16ca582d6a1002"
+  },
+  "reporting/__init__.py": {
+    "before": null,
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "reporting/services.py": {
+    "before": null,
+    "after": "312ad79a35922f4838f9374fbbb8870b1241c1ad24e6f35358f85dfb781978cb"
+  },
+  "static/ndc/css/staff-branding.css": {
+    "before": "7e04ba410599638de319b9b1533c7b37e920805112eeccafd8a9c31b179da59e",
+    "after": "244c06c6759c6acc32969c968a7470653619abf376b07120958ff8f018059ddf"
+  },
+  "templates/admin/index.html": {
+    "before": "4fc76ef363d47e4aaaa16d316c3e3adeff28c92ef017dcf7fb4357bed9786358",
+    "after": "b3bd3ee9f68af1d25c0317ac30e9bebb66634e74fa36377141ad5e48a2727fa1"
+  },
+  "templates/admin/ndc22_dashboard.html": {
+    "before": null,
+    "after": "35b1d0a490dde84fa3d1e3254085c016a80326abfe419d5c06ac08bd08dd8c08"
+  },
+  "templates/admin/ndc22_metrics.html": {
+    "before": null,
+    "after": "d0806183559ea20710a5bfa31e6588fba76c7fb58c696f0a0ad175d3bc52f025"
+  },
+  "templates/admin/ndc22_receipt.html": {
+    "before": null,
+    "after": "aedca70671576c439ef49969e90149f7fa5f7f03160ffafda141ed5ffe088dbc"
+  },
+  "templates/admin/ndc22_records.html": {
+    "before": null,
+    "after": "97b44168831a3a804aaccbbf882a153cbbba5e2e0f8a9c04d90f53853c32c23a"
+  },
+  "templates/admin/ndc22_reports.html": {
+    "before": null,
+    "after": "1d1a1031587ffb2b8f283d221061661f96436ff51fcb82dc0e50140e6373dd8e"
+  }
+}
